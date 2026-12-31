@@ -68,6 +68,13 @@ undergraduate:
     started: "2026.09"
     interests: ["LLM Evaluation & Robustness", "Retrieval-Augmented Generation", "Large Language Models"]
 
+  - name: "Songjae Kim"
+    name_ko: "김송재"
+    role: "Undergraduate Researcher"
+    photo: "songjae-kim.jpg"
+    started: "2027.01"
+    interests: ["Large Language Models", "Retrieval-Augmented Generation", "LLM Evaluation & Robustness"]
+
   - name: "Dohyun Namgung"
     name_ko: "남궁도현"
     role: "Undergraduate Researcher"
@@ -88,6 +95,13 @@ undergraduate:
     photo: "hyunsung-oh.jpg"
     started: "2026.12"
     interests: ["Retrieval-Augmented Generation", "LLM Evaluation & Robustness", "Personalization & Memory"]
+
+  - name: "Bogyeong Jung"
+    name_ko: "정보경"
+    role: "Undergraduate Researcher"
+    photo: "bogyeong-jung.jpg"
+    started: "2027.01"
+    interests: ["Large Language Models", "LLM Evaluation & Robustness", "Agent LLM"]
 
 # ---- 졸업생 ------------------------------------------------
 alumni: []
